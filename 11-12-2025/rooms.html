@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayEase | Rooms & Booking</title>
+
+    <meta name="description" content="Browse hotel rooms including deluxe, premium, family suites, and budget rooms.">
+    <meta name="keywords" content="hotel rooms, deluxe room, booking, suites, family room">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">StayEase</div>
+
+    <nav id="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="active" href="rooms.html">Rooms</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa fa-bars"></i>
+    </div>
+</header>
+
+<section class="page-header">
+    <h1>Rooms & Booking</h1>
+    <p>Choose your perfect stay.</p>
+</section>
+
+<!-- Filters -->
+<section class="filters container">
+    <h2>Filter by Category</h2>
+    <div class="filter-buttons">
+        <button>Deluxe</button>
+        <button>Premium</button>
+        <button>Suite</button>
+        <button>Family</button>
+        <button>Budget</button>
+    </div>
+</section>
+
+<!-- Room Cards -->
+<section class="rooms-list container">
+
+    <div class="room-card fade-in">
+        <img src="images/room1.jpg" alt="Deluxe King Room">
+        <div class="room-info">
+            <h3>Deluxe King Room</h3>
+            <p class="price">$120 / night</p>
+
+            <p class="description">A luxury room with modern design, balcony, and city view.</p>
+
+            <div class="amenities">
+                <i class="fa fa-wifi"></i>
+                <i class="fa fa-snowflake"></i>
+                <i class="fa fa-tv"></i>
+                <i class="fa fa-person-swimming"></i>
+            </div>
+
+            <p class="rating">Comfort: <span class="luxury">Luxury</span></p>
+            <p class="availability available">Available</p>
+
+            <button class="wishlist"><i class="fa fa-heart"></i> Add to Wishlist</button>
+        </div>
+    </div>
+
+    <div class="room-card fade-in">
+        <img src="images/room2.jpg" alt="Family Suite">
+        <div class="room-info">
+            <h3>Family Suite</h3>
+            <p class="price">$180 / night</p>
+
+            <p class="description">Perfect for families, includes two beds and lounge space.</p>
+
+            <div class="amenities">
+                <i class="fa fa-wifi"></i>
+                <i class="fa fa-snowflake"></i>
+                <i class="fa fa-utensils"></i>
+            </div>
+
+            <p class="rating">Comfort: <span class="moderate">Moderate</span></p>
+            <p class="availability limited">Few Rooms Left</p>
+
+            <button class="wishlist"><i class="fa fa-heart"></i> Add to Wishlist</button>
+        </div>
+    </div>
+
+    <div class="room-card fade-in">
+        <img src="images/room3.jpg" alt="Budget Room">
+        <div class="room-info">
+            <h3>Budget Room</h3>
+            <p class="price">$60 / night</p>
+
+            <p class="description">Affordable, clean, and comfortable rooms for budget travelers.</p>
+
+            <div class="amenities">
+                <i class="fa fa-wifi"></i>
+                <i class="fa fa-fan"></i>
+            </div>
+
+            <p class="rating">Comfort: <span class="easy">Easy</span></p>
+            <p class="availability unavailable">Unavailable</p>
+
+            <button class="wishlist"><i class="fa fa-heart"></i> Add to Wishlist</button>
+        </div>
+    </div>
+
+</section>
+
+<script src="js/main.js"></script>
+
+
+
+
+
+
+
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- About -->
+        <div class="footer-section">
+            <h3>StayEase</h3>
+            <p>Your trusted hotel booking partner for luxury, comfort, and affordability.</p>
+
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pages/about.html">About Us</a></li>
+                <li><a href="pages/rooms.html">Rooms</a></li>
+                <li><a href="pages/services.html">Services</a></li>
+                <li><a href="pages/blog.html">Travel Guide</a></li>
+                <li><a href="pages/contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Customer Support -->
+        <div class="footer-section">
+            <h4>Customer Support</h4>
+            <ul>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Booking Policies</a></li>
+                <li><a href="#">Refund Policy</a></li>
+                <li><a href="#">Safety & Hygiene</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-section">
+            <h4>Contact Info</h4>
+            <p><i class="fa fa-phone"></i> +1 234 567 890</p>
+            <p><i class="fa fa-envelope"></i> support@stayease.com</p>
+            <p><i class="fa fa-location-dot"></i> 123 StayEase Street, California, USA</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 StayEase. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
